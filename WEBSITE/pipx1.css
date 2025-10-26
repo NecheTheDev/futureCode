@@ -1,0 +1,15 @@
+/* This wont affect the css code apparently */
+body {
+    background-color: #ff00ff;
+}
+
+h1 {
+    border-bottom: 3px solid  #facdba;
+    font-style: italic;
+}
+
+h2 {
+    color: #1c721a;
+}
+
+li {list-style: square;}

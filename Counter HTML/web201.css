@@ -1,0 +1,27 @@
+#count{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    color: black;
+}
+
+#div1{
+    padding: 0.001em;
+    text-align: center;
+    font-size: 10em;
+    color: black;
+}
+
+.button{
+    padding: 0.2em 0.1em;
+    font-size: 0.2em;
+    color: black;
+    background-color: antiquewhite;
+    border-radius: 0.8em;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.button:hover{
+    background-color: rgb(71, 40, 0)
+}

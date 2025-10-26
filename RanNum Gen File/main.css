@@ -1,0 +1,19 @@
+
+
+body {
+    text-align: center;
+}
+#button1 {
+    background-color: rgb(133, 133, 196);
+    text-align: center;
+    size: 2em;
+    font-size: 3em;
+}
+
+.btn {
+    font-size: 3em;
+}
+
+div {
+    word-spacing: 2em;
+}
